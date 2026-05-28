@@ -7,9 +7,9 @@ import java.sql.Statement;
 
 public class UpdateQuery {
     public static void main(String[] args) {
-        String url = "jdbc:mysql://127.0.0.1:3306/jdbc";
-        String username = "root";
-        String password = "admin@123";
+        String url = "";
+        String username = "";
+        String password = "";
         String query = "UPDATE emp SET salary = 100000 WHERE id = 1";
 
         try{

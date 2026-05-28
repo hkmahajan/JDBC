@@ -11,9 +11,9 @@ public class Insert {
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
-        String url = "jdbc:mysql://127.0.0.1:3306/jdbc";
-        String username = "root";
-        String password = "admin@123";
+        String url = "";
+        String username = "";
+        String password = "";
 
         String query = "INSERT INTO emp(id,name,job_title,salary) VALUES (?,?,?,?)";
 

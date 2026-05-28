@@ -5,9 +5,9 @@ import java.sql.*;
 public class SelectQuery {
     public static void main(String[] args) {
 
-        String url = "jdbc:mysql://127.0.0.1:3306/jdbc";
-        String username = "root";
-        String password = "admin@123";
+        String url = "";
+        String username = "";
+        String password = "";
         String query = "SELECT * FROM EMP;";
         try{
             Connection conn = DriverManager.getConnection(url,username,password);

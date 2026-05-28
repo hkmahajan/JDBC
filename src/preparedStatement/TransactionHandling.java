@@ -8,9 +8,9 @@ import java.sql.SQLException;
 public class TransactionHandling {
     public static void main(String[] args) {
 
-        String url = "jdbc:mysql://127.0.0.1:3306/jdbc";
-        String username = "root";
-        String password = "admin@123";
+        String url = "";
+        String username = "";
+        String password = "";
         String withdrawalQuery = "UPDATE acc SET bal = bal - ? WHERE acc_no = ? AND bal >= ?";
         String depositQuery = "UPDATE acc SET bal=bal+? WHERE acc_no = ?";
 

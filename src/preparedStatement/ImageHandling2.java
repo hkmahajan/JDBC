@@ -7,10 +7,10 @@ import java.sql.*;
 public class ImageHandling2 {
     public static void main(String[] args) {
 
-        String url = "jdbc:mysql://127.0.0.1:3306/jdbc";
-        String username = "root";
-        String password = "admin@123";
-        String Folder_path = "D:\\Image\\";
+        String url = "";
+        String username = "";
+        String password = "";
+        String Folder_path = "";
         String query = "SELECT image_data FROM image_table WHERE image_id = ?";
         String image_path = Folder_path+"extractedImage.png";
 

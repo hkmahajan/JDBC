@@ -9,10 +9,10 @@ import java.sql.SQLException;
 
 public class ImageHandling {
     public static void main(String[] args) {
-        String url = "jdbc:mysql://127.0.0.1:3306/jdbc";
-        String username = "root";
-        String password = "admin@123";
-        String image_path ="C:\\Users\\hkmah\\Downloads\\NarendraModiji-Abstract.png";
+        String url = "";
+        String username = "";
+        String password = "";
+        String image_path ="";
         String query = "INSERT INTO image_table(image_data) VALUES (?)";
 
         try{
